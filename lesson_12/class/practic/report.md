@@ -111,4 +111,4 @@ Task № 2 (Феномен Рунге)
   16 |     17 |              14.387237
 ```
 
-[task2_plot](./assets/task2_plot.png)
+![task2_plot](./assets/task2_plot.png)

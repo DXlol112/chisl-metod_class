@@ -1,6 +1,5 @@
 # Итерационный метод Якоби для решения СЛАУ
 
-> [Оригинал лекции в PDF](https://github.com/yaroslavrychikin-crypto/chisl-metod/blob/b6d6f0e218b3358dc17d7e076f2899111db71a58/%D0%AF%D0%BA%D0%BE%D0%B1%D0%B8%2011%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf)
 
 ## 1. Идея итерационного решения
 

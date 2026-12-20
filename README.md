@@ -18,10 +18,10 @@
 | 10 | [СЛАУ и метод Гаусса](lesson_10/class/lecture.md) | [Решение СЛАУ методом Гаусса на Python](lesson_10/class/practic/main.py) | [СЛАУ и метод Гаусса](lesson_10/hw/hw.md) · [Код](lesson_10/hw/main.py) |
 | 11 | [Итерационный метод Якоби для решения СЛАУ](lesson_11/class/lecture.md) | [Решение СЛАУ методом Якоби на Python](lesson_11/class/main.py) | [Метод Якоби](lesson_11/hw/hw.md) · [Код](lesson_11/hw/main.py) |
 | 12 | [Интерполяция по табличным данным](lesson_12/class/lecture.md) | [Линейная интерполяция и полином Лагранжа на Python](lesson_12/class/lecture.md#5-практическая-часть-реализация-обоих-методов) · [Отчёт](lesson_12/class/practic/report.md) · [Код](lesson_12/class/practic/main.py) | [Интерполяция по табличным данным](lesson_12/hw/hw.md) · [Код](lesson_12/hw/main.py) |
-| 13 | — | [Линейная аппроксимация методом наименьших квадратов](lesson_13/class/main.py) | — |
+| 13 | [Аппроксимация и метод наименьших квадратов](lesson_13/class/lecture.md) | [Линейная аппроксимация методом наименьших квадратов](lesson_13/class/main.py) | — |
 | 14 | — | [Обработка телеметрии](lesson_14/process.py) · [Данные](lesson_14/telemetry.csv) | — |
-| 15 | — | [Численное дифференцирование](lesson_15/class/main.py) | — |
-| 16 | — | [Численное интегрирование по табличным данным](lesson_16/main.py) | — |
+| 15 | [Численное дифференцирование по табличным данным](lesson_15/class/lecture.md) | [Численное дифференцирование](lesson_15/class/main.py) | — |
+| 16 | [Методы прямоугольников и трапеций](lesson_16/class/lecture.md) | [Численное интегрирование по табличным данным](lesson_16/main.py) | — |
 
 ## Структура
 
@@ -140,14 +140,18 @@
 │       └── main.py
 ├── lesson_13/
 │   └── class/
+│       ├── lecture.md
 │       └── main.py
 ├── lesson_14/
 │   ├── process.py
 │   └── telemetry.csv
 ├── lesson_15/
 │   └── class/
+│       ├── lecture.md
 │       └── main.py
 ├── lesson_16/
+│   ├── class/
+│   │   └── lecture.md
 │   └── main.py
 ├── .gitignore
 ├── LICENSE
